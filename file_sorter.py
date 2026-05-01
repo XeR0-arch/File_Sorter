@@ -1,7 +1,7 @@
 import os
 
-#folder_path = "C:/Users/Acer/Downloads"
-folder_path = "/storage/emulated/0/Download"
+folder_path = "C:/Users/Acer/Downloads"
+#folder_path = "/storage/emulated/0/Download"
 def check_duplicate(file_name, folder_path):
     if os.path.exists(folder_path + "/" + file_name):
         return False
